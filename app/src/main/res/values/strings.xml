@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Sony Remote Control</string>
+    <string name="sony_kd_40_fernbedienung">Sony KD-40 Fernbedienung</string>
+    <string name="tv_ip_adresse">TV IP-Adresse:</string>
+    <string name="z_b_192_168_1_100">z.B. 192.168.1.100</string>
+    <string name="verbinden">Verbinden</string>
+    <string name="nicht_verbunden">Nicht verbunden</string>
+    <string name="verbindung_wird_getestet">Verbindung wird getestet...</string>
+</resources>
